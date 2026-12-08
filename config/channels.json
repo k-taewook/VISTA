@@ -1,0 +1,20 @@
+{
+  "period_ms": 500,
+  "anomaly": {
+    "start_prob": 0.01,
+    "spike_ratio": 0.5,
+    "spike_len_samples": [1, 3],
+    "drift_len_samples": [15, 30]
+  },
+  "detect": {
+    "short_n": 5,
+    "long_n": 20,
+    "warn_ratio": 0.8,
+    "grace": 5
+  },
+  "channels": [
+    {"name": "Temp",      "unit": "degC", "mean": 25.0,  "sigma": 0.5, "low": 20.0, "high": 30.0,  "rate_limit": 1.0},
+    {"name": "Pressure",  "unit": "kPa",  "mean": 100.0, "sigma": 1.0, "low": 95.0, "high": 105.0, "rate_limit": 1.8},
+    {"name": "Vibration", "unit": "mm/s", "mean": 2.0,   "sigma": 0.2, "low": 0.5,  "high": 3.5,   "rate_limit": 0.4}
+  ]
+}

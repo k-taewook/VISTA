@@ -1,0 +1,17 @@
+# LabVIEW 임시·개인 설정 파일
+*.lvlps
+*.aliases
+.*.UserState/
+*.lvbitx
+builds/
+
+# 로컬 백업, 편집기·도구 설정
+src_backup_week5/
+.claude/
+~$*
+__pycache__/
+*.pyc
+
+# 학번이 들어간 발표 원본 (공개용은 docs/presentation/)
+docs/VISTA_최종보고.pptx
+docs/VISTA_중간보고.pptx

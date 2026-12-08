@@ -1,2 +1,14 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# LabVIEW 바이너리 (줄바꿈 변환 금지)
+*.vi binary
+*.ctl binary
+*.vit binary
+*.vim binary
+*.lvlib binary
+
+# 문서·이미지
+*.pptx binary
+*.pdf binary
+*.png binary
