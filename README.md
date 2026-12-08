@@ -11,7 +11,6 @@
 | 구현 | LabVIEW 2026 Q3 (시스템 전체), Python (검증용 참조 구현) |
 | 하드웨어 | 사용하지 않음 (DAQ 없이 소프트웨어로 전 과정 구현) |
 | 발표 자료 | [VISTA_발표자료.pdf](docs/presentation/VISTA_발표자료.pdf) |
-| 시연 영상 | (링크 추가 예정) |
 
 ![Monitor 대시보드](docs/images/monitor_alarm.png)
 
